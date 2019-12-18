@@ -9,7 +9,7 @@ Currently, this repo is still in development and we are planning to release alph
 You can suggest your or ask for features in the issues section
 
 The following is the YAML representation:
-[sample config](https://github.com/samtholiya/mockServer/blob/master/sample.yaml)
+[sample config](https://github.com/samtholiya/mockServer/blob/master/sample_generated.yaml)
 
 Feel free to suggest any feature requirement for release in the next alpha version
 
